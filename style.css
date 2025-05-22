@@ -103,3 +103,11 @@ body {
     border: 5px solid #000;           /* increased border size with black color */
     box-shadow: 0 0 15px rgba(0, 0, 0, 0.8); /* stronger black shadow */
 }
+
+.logo-text {
+    font-size: 1.5rem;         /* Adjusted font size */
+    text-shadow: 0 0 5px red, 0 0 10px red;
+    padding: 5px;              /* Add some padding for the shadow to be visible */
+    box-shadow: 0 0 10px red;   /* Outer red shadow */
+    border: 2px solid transparent; /* Ensure space for the shadow */
+}

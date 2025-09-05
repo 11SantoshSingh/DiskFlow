@@ -11,7 +11,7 @@ body {
     background: linear-gradient(to right, black, rgb(41, 3, 3)) !important;
     border: none !important;
     color: white !important;
-    box-shadow: 0 0 30px red;
+    box-shadow: 0 0 30px rgb(208, 64, 204));
 }
 
 .btn:hover {
@@ -82,15 +82,15 @@ body {
 }
 
 .gradient-bg {
-    background: linear-gradient(to right, black, red);
+    background: linear-gradient(to right, black, rgb(188, 34, 165));
 }
 
 .glow-text {
-    text-shadow: 0 0 5px red, 0 0 10px red;
+    text-shadow: 0 0 5px rgb(181, 52, 161), 0 0 10px rgb(191, 68, 191);
 }
 
 .glow-text-sm {
-    text-shadow: 0 0 5px red;
+    text-shadow: 0 0 5px rgb(200, 57, 176);
 }
 
 .container {
@@ -106,8 +106,8 @@ body {
 
 .logo-text {
     font-size: 1.5rem;         /* Adjusted font size */
-    text-shadow: 0 0 5px red, 0 0 10px red;
+    text-shadow: 0 0 5px rgb(159, 45, 181), 0 0 10px red;
     padding: 5px;              /* Add some padding for the shadow to be visible */
-    box-shadow: 0 0 10px red;   /* Outer red shadow */
+    box-shadow: 0 0 10px rgb(186, 61, 184);   /* Outer red shadow */
     border: 2px solid transparent; /* Ensure space for the shadow */
 }
